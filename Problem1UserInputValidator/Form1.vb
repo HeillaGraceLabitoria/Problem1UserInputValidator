@@ -1,9 +1,9 @@
 ﻿Public Class Form1
     Private Sub Button1_Click(sender As Object, e As EventArgs) Handles Button1.Click
+
         Dim age As Integer
 
-        ' Clear previous messages
-        lblResult.Text = ""
+
 
         Try
             ' Get the text from the TextBox and attempt to convert it to a number.
@@ -29,11 +29,6 @@
             ' This block catches our custom error for negative age.
             lblResult.ForeColor = Color.Red
             lblResult.Text = ex.Message ' This will display "Age cannot be negative."
-
-        Catch ex As Exception
-            ' A generic catch for any other unexpected errors.
-            lblResult.ForeColor = Color.Red
-            lblResult.Text = "An unexpected error occurred: " & ex.Message
 
         End Try
     End Sub
